@@ -12,7 +12,7 @@ OKGO uses the .NET 4.6 Framework and is designed to run on Windows 8 / 8.1 / 10 
 
 3. Launch *OK, Game On* from your desktop or start menu
 
-4. Optionally [Configure your eye tracker/switch input](Configure-tracker-switch)
+4. Optionally [Configure your eye tracker/switch input](Configure-eye-tracker-&-switch-input)
 
 # Tips and tricks
 
