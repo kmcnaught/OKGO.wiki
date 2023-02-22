@@ -1,4 +1,4 @@
-By default, OKGO ships with a selection of example keyboards. Some of these are specific to particular games, others are generic interfaces that can be used across many games. It may often be helpful to use the generic keyboards to test out how useable a game is, and then decide which keys you need and design your own keyboard for a specific game. 
+By default, OKGO ships with a selection of example keyboards. Some of these are specific to particular games, while others are generic interfaces that can be used across many games. It may often be helpful to use the generic keyboards to test out how useable a game is, and then decide which keys you need and design your own keyboard for a specific game. 
 
 But default OK, Game On will load this folder of bundled keyboards, but you can also or load a particular file directly. 
 
