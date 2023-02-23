@@ -52,3 +52,18 @@ OKGO keyboards are defined using a grid of keys across the screen. We tell OKGO 
     </Content>
 </Keyboard>
 ```
+
+## Keyboard properties
+
+Here is a comprehensive list of all properties and how to use them
+
+### General properties
+
+### Size + position
+
+### Appearance
+
+## Key definitions
+
+
+### KeyGroup definitions
