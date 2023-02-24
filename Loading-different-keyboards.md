@@ -16,4 +16,4 @@ OK Game On can launch keyboards directly:
 - A folder containing multiple XML files - right click on the folder in Windows Explorer and select "Open with OKGameOn...". This will open a menu listing the files that can be opened
 - A single .okgo file - double click the file to launch automatically 
 
-To make your own .okgo file for a single interface, you just need to take a working XML keyboard file and rename it `.okgo` instead of `.XML`. If you want multiple keyboards included, either as a list of keyboards to select from or to provide hidden extra keyboards (only accessible through keys which link to them) then make a `.ZIP` file containing all the keyboards and rename from `.ZIP` to `.okgo`
+To make your own .okgo file for a single interface, you just need to select one or more XML keyboard files in Windows Explorer and right click -> Send to -> Compressed (zipped) folder. Rename the file from `.ZIP` to `.okgo`. If you cannot see the `.ZIP` extension you may need to enable `File name extensions` in the `View` menu of Windows Explorer.
