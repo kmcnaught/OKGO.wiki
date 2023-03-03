@@ -13,18 +13,49 @@ Here is a simple example of a `DynamicKey`, which has the label "A" and when you
 
 You can define the following properties as XML elements inside the key
 
-`<Label>` - the label that appears on the key
-`<Symbol>` - the symbol that appears on the key (see 
+* `<Label>` - the label that appears on the key
+* `<Symbol>` - the symbol that appears on the key (see [Symbols](Symbols) for a list of available symbols)
+* `<ShiftDownLabel> - an alternative label to show when `Shift` is held down
+* `<KeyGroup>` - a key may have one or more `KeyGroup` elements to associate it with a `KeyGroup` named in the XML file - see [Key groups](Key-groups) for more information
+
+A key also can have the following optional attributes:
+* `Row` - which row of the grid to be placed in (if not declared it will be positioned automatically)
+* `Col` - which column of the grid to be placed in (if not declared it will be positioned automatically)
+* `Width` - the width, in number of columns (defaults to 1)
+* `Height` - the height, in number of rows (defaults to 1)
+* Any of the attributes of a [Key group](Key-groups) may be declared here and will act as override values for this key.
+
+For example, this key has lots of optional elements and attributes. It presses the keyboard key "p":
+```
+<DynamicKey Row="3" Col="4" Width="2" Height="1" ForegroundColor="green">
+     <Label>p</Label>
+     <ShiftDownLabel>P</ShiftDownLabel>
+     <KeyPress>p</KeyPress>
+     <KeyGroup>LetterKeys</KeyGroup>
+</DynamicKey>	
+```
+
 
 ## Multiple actions in one key
 
-If you want more than one action to occur in a single key press, just add each element one after another. They will be performed in the order they appear in the `DynamicKey` declaration. 
+If you want more than one action to occur in a single key press, just add each element one after another. They will be performed in the order they appear in the `DynamicKey` declaration. For instance, this key presses (A) then (B) then (X) with 100ms delays between each press.
+
+```
+<DynamicKey>
+     <Label>A</Label>
+     <KeyPress>XBoxA</KeyPress>
+     <Wait>100</Wait>
+     <KeyPress>XBoxB</KeyPress>
+     <Wait>100</Wait>
+     <KeyPress>XBoxX</KeyPress>
+</DynamicKey>	
+```
 
 ## Key presses, in different ways
 
 When you press a key on a physical keyboard or a gamepad with your finger or thumb, what actually happens is the key is pressed DOWN and then shortly afterwards the key is released UP. In many games, this natural short delay is necessary for the associated action to occur. 
 
-The above example is the simplest way to perform a full keypress (DOWN and then UP). It includes a short default delay. This delay can be customised in OKGO's settings (right click -> Settings -> Controls).
+A `KeyPress` action as used in the above examples is the simplest way to perform a full keypress (DOWN and then UP). It includes a short default delay. This delay can be customised in OKGO's settings (right click -> Settings -> Controls).
 
 Sometimes you may need more control over a key press, for instance pressing a particular button/key for longer, or pressing more than one button at a time. In this case you can explicitly control the `KeyDown` and `KeyUp` events separately. Here is an example in which the (A) button is pressed for 500 milliseconds. 
 
