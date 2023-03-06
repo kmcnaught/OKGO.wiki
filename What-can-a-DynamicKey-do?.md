@@ -1,7 +1,7 @@
 A `<DynamicKey>` defines a single eye-selectable key placed an interface, with one or more behaviours associated with it. 
 
 Here is a simple example of a `DynamicKey`, which has the label "A" and when you select it, it causes the (A) button on a gamepad to be pressed:
-```
+```xml
 <DynamicKey>
      <Label>A</Label>
      <KeyPress>XBoxA</KeyPress>
@@ -26,7 +26,7 @@ A key also can have the following optional attributes:
 * Any of the attributes of a [Key group](Key-groups) may be declared here and will act as override values for this key.
 
 For example, this key has lots of optional elements and attributes. It presses the keyboard key "p":
-```
+```xml
 <DynamicKey Row="3" Col="4" Width="2" Height="1" ForegroundColor="green">
      <Label>p</Label>
      <ShiftDownLabel>P</ShiftDownLabel>
@@ -40,7 +40,7 @@ For example, this key has lots of optional elements and attributes. It presses t
 
 If you want more than one action to occur in a single key press, just add each element one after another. They will be performed in the order they appear in the `DynamicKey` declaration. For instance, this key presses (A) then (B) then (X) with 100ms delays between each press.
 
-```
+```xml
 <DynamicKey>
      <Label>A</Label>
      <KeyPress>XBoxA</KeyPress>
@@ -59,7 +59,7 @@ A `KeyPress` action as used in the above examples is the simplest way to perform
 
 Sometimes you may need more control over a key press, for instance pressing a particular button/key for longer, or pressing more than one button at a time. In this case you can explicitly control the `KeyDown` and `KeyUp` events separately. Here is an example in which the (A) button is pressed for 500 milliseconds. 
 
-```
+```xml
 <DynamicKey>
      <Label>A</Label>
      <KeyDown>XBoxA</KeyDown>
@@ -69,7 +69,7 @@ Sometimes you may need more control over a key press, for instance pressing a pa
 ```
 
 This key presses (A) and (B) together for 200 milliseconds
-```
+```xml
 <DynamicKey>
      <Label>A</Label>
      <KeyDown>XBoxA</KeyDown>
@@ -82,7 +82,7 @@ This key presses (A) and (B) together for 200 milliseconds
 
 You may also want to lock down a key/button. For this you can use a `KeyToggle`. The first time you activate this key, it will hold the button down, and the next time it will release the button. While the button is held down, the key will appear "locked" to show you that it's still active.
 
-```
+```xml
 <DynamicKey>
      <Label>A</Label>
      <KeyToggle>XBoxA</KeyToggle>
