@@ -79,3 +79,37 @@ This key presses (A) and (B) together for 200 milliseconds
      <KeyUp>XBoxA</KeyUp>
 </DynamicKey>	
 ```
+
+You may also want to lock down a key/button. For this you can use a `KeyToggle`. The first time you activate this key, it will hold the button down, and the next time it will release the button. While the button is held down, the key will appear "locked" to show you that it's still active.
+
+```
+<DynamicKey>
+     <Label>A</Label>
+     <KeyToggle>XBoxA</KeyToggle>
+</DynamicKey>	
+```
+
+## What can you press?
+A `KeyDown`, `KeyUp`, `KeyPress` or `KeyToggle` can be defined for any of the following "keys":
+* A button on a gamepad: 
+  Face buttons:
+  * `XboxA`
+  * `XboxB`
+  * `XboxX`
+  * `XboxY`
+  * `XboxStart`
+  * `XboxBack`
+  * `XboxGuide`
+  D-pad: 
+  * `XboxUp`
+  * `XboxDown`
+  * `XboxLeft`
+  * `XboxRight`
+  Press down sticks:
+  * `XboxLeftThumb` 
+  * `XboxRightThumb`
+  Shoulder/bumper/triggers
+  * `XboxLeftShoulder` 
+  * `XboxRightShoulder`   
+  * `XBoxLeftTrigger` 
+  * `XBoxRightTrigger`
