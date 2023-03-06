@@ -60,7 +60,8 @@ OKGO supports anything that Optikey supports except for "look to scroll" functio
 ```
 
 This XML produces a keyboard that looks like this: 
-![image](https://user-images.githubusercontent.com/12151404/220885964-e98b4ad0-b2cb-41ed-9e5f-40d30a627de3.png)
+
+![Screenshot showing keyboard](https://user-images.githubusercontent.com/12151404/223106537-d748f3ee-cb7a-4eb7-965b-b71d4dc56ebe.jpg)
 
 ## XML parts
 
