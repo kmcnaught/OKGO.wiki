@@ -91,25 +91,14 @@ You may also want to lock down a key/button. For this you can use a `KeyToggle`.
 
 ## What can you press?
 A `KeyDown`, `KeyUp`, `KeyPress` or `KeyToggle` can be defined for any of the following "keys":
+
 * A button on a gamepad: 
-  Face buttons:
-  * `XboxA`
-  * `XboxB`
-  * `XboxX`
-  * `XboxY`
-  * `XboxStart`
-  * `XboxBack`
-  * `XboxGuide`
-  D-pad: 
-  * `XboxUp`
-  * `XboxDown`
-  * `XboxLeft`
-  * `XboxRight`
-  Press down sticks:
-  * `XboxLeftThumb` 
-  * `XboxRightThumb`
-  Shoulder/bumper/triggers
-  * `XboxLeftShoulder` 
-  * `XboxRightShoulder`   
-  * `XBoxLeftTrigger` 
-  * `XBoxRightTrigger`
+  * Face buttons: `XboxA`, `XboxB`, `XboxX`, `XboxY`, `XboxStart`, `XboxBack`, `XboxGuide`
+  * D-pad: `XboxUp`, `XboxDown`, `XboxLeft`, `XboxRight`
+  * Click down sticks: `XboxLeftThumb` , `XboxRightThumb`
+  * Shoulder/bumper/triggers: `XboxLeftShoulder` , `XboxRightShoulder`   , `XBoxLeftTrigger` , `XBoxRightTrigger`
+* A single-character key like `w`, `a`, `s`, `d`
+* A named function key like `Space` or `F12`. This can match:
+  * the (case-sensitive) name of a builtin FunctionKey with associated VirtualKeyCode from this list: [FunctionKeysExtensions.cs](https://github.com/kmcnaught/okgo/blob/main/src/JuliusSweetland.OptiKey.Core/Extensions/FunctionKeysExtensions.cs) 
+  * the (case-insensitive) name of any key from [InputSimulator's VirtualKeyCodes](https://github.com/TChatzigiannakis/InputSimulatorPlus/blob/master/WindowsInput/Native/VirtualKeyCode.cs), for instance `<KeyUp>SNAPSHOT</KeyUp>` or `<KeyUp>Snapshot</KeyUp>`
+
