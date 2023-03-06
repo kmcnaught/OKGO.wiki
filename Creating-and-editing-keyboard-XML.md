@@ -1,4 +1,6 @@
-OKGO keyboards are defined using a grid of keys across the screen. We tell OKGO where to put each key using XML. OKGO supports anything that Optikey supports except for "look to scroll" functionality. Extensive documentation can be found at https://github.com/Optikey/Optikey/wiki/Creating-and-Using-Dynamic-Keyboards, but this page will highlight the key things you need to know to build or edit a keyboard for a game
+OKGO keyboards are defined using a grid of keys across the screen. We tell OKGO where to put each key using XML. 
+
+OKGO supports anything that Optikey supports except for "look to scroll" functionality. Extensive documentation can be found at https://github.com/Optikey/Optikey/wiki/Creating-and-Using-Dynamic-Keyboards, but this page will highlight the key things you need to know to build or edit a keyboard for a game
 
 ## Basic XML structure
 ```xml
@@ -60,17 +62,43 @@ OKGO keyboards are defined using a grid of keys across the screen. We tell OKGO 
 This XML produces a keyboard that looks like this: 
 ![image](https://user-images.githubusercontent.com/12151404/220885964-e98b4ad0-b2cb-41ed-9e5f-40d30a627de3.png)
 
-## Keyboard properties
+## XML parts
+
+The main structure of a keyboard XML file is:
+- keyboard properties, including a definition of the grid
+- optional keygroups, which can be used to change the behaviour of a group of keys together
+- a list of keys, each containing properties and a list of actions. 
+
+### Keyboard properties
 
 Here is a comprehensive list of all properties and how to use them
 
-### General properties
+#### General properties
 
-### Size + position
+#### Size + position
 
-### Appearance
+#### Appearance
 
-## Key definitions
-
+### Key definitions
+See [What can a DynamicKey do?](What-can-a-DynamicKey-do%3F) for full details of what keys are capable of
 
 ### KeyGroup definitions
+
+You may optionally define key groups with certain properties, to override the default styling or behaviour of on or more keys. The name of the keygroup can be used in a key definition to associate a key with a  key group. 
+
+Keygroups can be used for styling, for example any keys assigned this keygroup will have an orange background and green foreground. 
+```
+    <KeyGroup Name="OrangeKeys" BackgroundColor="orange" ForegroundColor="green"/>
+```
+
+They can also be used to change dwelling behaviour, for instance any keys assigned this keygroup will trigger as soon as you look at them (and then trigger a second time after a full dwell has elapsed)
+```
+    <KeyGroup Name="FastKeys" CompletionTimes="1%, 100%" />
+```
+
+This keygroup will use a full dwell time initially, but if you keep looking at it it will repeat with a quicker dwell each time - useful for scrolling down a list with arrow keys, for example:
+```
+    <KeyGroup Name="AcceleratingKeys" CompletionTimes="100%, 80%, 60%, 40%, 25%, 25%"  />    
+```
+
+More information about all the properties that can be set in a key group are found at [Creating-and-Using-Dynamic-Keyboards](https://github.com/Optikey/Optikey/wiki/Creating-and-Using-Dynamic-Keyboards#keyboard-header)
