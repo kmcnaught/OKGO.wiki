@@ -81,7 +81,7 @@ Here is a comprehensive list of all properties and how to use them
 #### Appearance
 
 ### Key definitions
-See [What can a DynamicKey do?](What-can-a-DynamicKey-do%3F) for full details of what keys are capable of
+See [What can a DynamicKey do?](What-can-a-DynamicKey-do) for full details of what keys are capable of
 
 ### KeyGroup definitions
 
