@@ -14,18 +14,22 @@ You may also find that instead of an actual icon you can use a emoticon or other
 ```xml
         <DynamicKey>
             <Label>Ⓐ</Label>
+            <KeyPress>XboxA</KeyPress>
         </DynamicKey>
 
         <DynamicKey>
             <Label>Ⓑ</Label>
+            <KeyPress>XboxB</KeyPress>
         </DynamicKey>
         
         <DynamicKey>
             <Label>Ⓧ</Label>
+            <KeyPress>XboxX</KeyPress>
         </DynamicKey>
 
         <DynamicKey>
             <Label>Ⓨ</Label>
+            <KeyPress>XboxY</KeyPress>
         </DynamicKey>
 ```
 
