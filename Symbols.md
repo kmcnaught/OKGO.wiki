@@ -10,7 +10,26 @@ When you define a `DynamicKey`, it can be given a label and/or a symbol. If it h
 
 The possible values for the symbol can either be one of the built-in Optikey symbols listed here: [Optikey symbols](Optikey-symbols) or an icon in the MahApp's icon library listed here: [MaterialDesign symbols](MaterialDesign-symbols)
 
-For example, this keyboard shows different arrow symbols available, and the difference between keys with either symbol, label or both:
+You may also find that instead of an actual icon you can use a emoticon or other symbol as a `Label`. You may need to google for the symbol and copy-paste it into your XML file. For instance:
+```xml
+        <DynamicKey>
+            <Label>Ⓐ</Label>
+        </DynamicKey>
+
+        <DynamicKey>
+            <Label>Ⓑ</Label>
+        </DynamicKey>
+        
+        <DynamicKey>
+            <Label>Ⓧ</Label>
+        </DynamicKey>
+
+        <DynamicKey>
+            <Label>Ⓨ</Label>
+        </DynamicKey>
+```
+
+As an example of the different symbols available in Optikey, this keyboard shows various arrows, and the difference between keys with either symbol, label or both:
 <details>
 <summary>Full keyboard XML</summary>
 
