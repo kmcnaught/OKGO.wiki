@@ -10,29 +10,6 @@ When you define a `DynamicKey`, it can be given a label and/or a symbol. If it h
 
 The possible values for the symbol can either be one of the built-in Optikey symbols listed here: [Optikey symbols](Optikey-symbols) or an icon in the MahApp's icon library listed here: [MaterialDesign symbols](MaterialDesign-symbols)
 
-You may also find that instead of an actual icon you can use a emoticon or other symbol as a `Label`. You may need to google for the symbol and copy-paste it into your XML file. For instance:
-```xml
-        <DynamicKey>
-            <Label>Ⓐ</Label>
-            <KeyPress>XboxA</KeyPress>
-        </DynamicKey>
-
-        <DynamicKey>
-            <Label>Ⓑ</Label>
-            <KeyPress>XboxB</KeyPress>
-        </DynamicKey>
-        
-        <DynamicKey>
-            <Label>Ⓧ</Label>
-            <KeyPress>XboxX</KeyPress>
-        </DynamicKey>
-
-        <DynamicKey>
-            <Label>Ⓨ</Label>
-            <KeyPress>XboxY</KeyPress>
-        </DynamicKey>
-```
-
 As an example of the different symbols available in Optikey, this keyboard shows various arrows, and the difference between keys with either symbol, label or both:
 <details>
 <summary>Full keyboard XML</summary>
@@ -113,6 +90,34 @@ As an example of the different symbols available in Optikey, this keyboard shows
     </Content>
 </Keyboard>
 ```
+
 </details>
 
 ![arrow_keys](https://user-images.githubusercontent.com/12151404/223766796-472e4807-4def-4ea4-b1e6-6cf05f35cc66.gif)
+
+
+You may also find that instead of an actual icon you can use a emoticon or other symbol as a `Label`. You may need to google for the symbol and copy-paste it into your XML file. For instance:
+```xml
+        <DynamicKey>
+            <Label>Ⓐ</Label>
+            <KeyPress>XboxA</KeyPress>
+        </DynamicKey>
+
+        <DynamicKey>
+            <Label>Ⓑ</Label>
+            <KeyPress>XboxB</KeyPress>
+        </DynamicKey>
+        
+        <DynamicKey>
+            <Label>Ⓧ</Label>
+            <KeyPress>XboxX</KeyPress>
+        </DynamicKey>
+
+        <DynamicKey>
+            <Label>Ⓨ</Label>
+            <KeyPress>XboxY</KeyPress>
+        </DynamicKey>
+```
+
+![image](https://user-images.githubusercontent.com/12151404/223792198-d0ac2fff-0ca7-46ca-b8a9-97a9525c4e29.png)
+
