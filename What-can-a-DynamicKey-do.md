@@ -100,5 +100,5 @@ A `KeyDown`, `KeyUp`, `KeyPress` or `KeyToggle` can be defined for any of the fo
 * A single-character key like `w`, `a`, `s`, `d`
 * A named function key like `Space` or `F12`. This can match:
   * the (case-sensitive) name of a builtin FunctionKey with associated VirtualKeyCode from this list: [FunctionKeysExtensions.cs](https://github.com/kmcnaught/okgo/blob/main/src/JuliusSweetland.OptiKey.Core/Extensions/FunctionKeysExtensions.cs) 
-  * the (case-insensitive) name of any key from [InputSimulator's VirtualKeyCodes](https://github.com/TChatzigiannakis/InputSimulatorPlus/blob/master/WindowsInput/Native/VirtualKeyCode.cs), for instance `<KeyUp>SNAPSHOT</KeyUp>` or `<KeyUp>Snapshot</KeyUp>`
+  * the (case-insensitive) name of any keyboard from [InputSimulator's VirtualKeyCodes](https://github.com/TChatzigiannakis/InputSimulatorPlus/blob/master/WindowsInput/Native/VirtualKeyCode.cs), for instance `<KeyUp>SNAPSHOT</KeyUp>` or `<KeyUp>Snapshot</KeyUp>`. This excludes keycodes associated with mouse buttons, such as `LBUTTON` which do not seem to work. 
 
