@@ -29,6 +29,8 @@ If the default sizing isn't to your liking, you can define separate size groups 
 </DynamicKey>
 ```
 
+### Turning off scaling behaviour
+
 You may find that the scaling of text and symbols is still too small, for example if you have a wide key with long text. In this case you can completely disable the "size group" scaling by setting two other properties (XML attributes): `AutoScaleToOneKeyWidth` and `AutoScaleToOneKeyHeight`. For example:
 ```xml
 <DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
@@ -36,6 +38,8 @@ You may find that the scaling of text and symbols is still too small, for exampl
      <Action>BackFromKeyboard</Action>
 </DynamicKey>
 ```
+
+### Special case for keygroups
 
 ⚠️ Note that if your key is part of a `KeyGroup` in the Dynamic keyboard, then this will override the `AutoScaleToOneKey[Width/Height]` attributes. In this case, you need to turn off the behaviour in **both** the key group *and* the individual keys, for example:
 ```xml
