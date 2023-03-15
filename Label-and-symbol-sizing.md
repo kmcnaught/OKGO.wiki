@@ -31,7 +31,7 @@ If the default sizing isn't to your liking, you can define separate size groups 
 
 ### Turning off scaling behaviour
 
-You may find that the scaling of text and symbols is still too small, for example if you have a wide key with long text. In this case you can completely disable the "size group" scaling by setting two other properties (XML attributes): `AutoScaleToOneKeyWidth` and `AutoScaleToOneKeyHeight`. For example:
+You may find that the scaling of text and symbols is still too small, for example if you have a wide key with long text. In this case you can completely disable the "size group" scaling by setting two other properties (XML attributes): `AutoScaleToOneKeyWidth` and `AutoScaleToOneKeyHeight`. This will make the text as big as possible in the key. For example:
 ```xml
 <DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
      <Label>Back</Label>      
