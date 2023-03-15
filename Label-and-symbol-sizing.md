@@ -30,7 +30,7 @@ If the default sizing isn't to your liking, you can define separate size groups 
 ```
 
 You may find that the scaling of text and symbols is still too small, for example if you have a wide key with long text. In this case you can completely disable the "size group" scaling by setting two other properties (XML attributes): `AutoScaleToOneKeyWidth` and `AutoScaleToOneKeyHeight`. For example:
-```
+```xml
 <DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
      <Label>Back</Label>      
      <Action>BackFromKeyboard</Action>
@@ -38,7 +38,7 @@ You may find that the scaling of text and symbols is still too small, for exampl
 ```
 
 ⚠️ Note that if your key is part of a `KeyGroup` in the Dynamic keyboard, then this will override the `AutoScaleToOneKey[Width/Height]` attributes. In this case, you need to turn off the behaviour in **both** the key group *and* the individual keys, for example:
-```
+```xml
 <KeyGroup Name="NavKeys" BackgroundColor="#907090" AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false"/>    
 <Content>    
     <DynamicKey AutoScaleToOneKeyWidth="false" AutoScaleToOneKeyHeight="false">
