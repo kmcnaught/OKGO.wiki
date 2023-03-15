@@ -99,7 +99,7 @@ They can also be used to change dwelling behaviour, for instance any keys assign
 
 This keygroup will use a full dwell time initially, but if you keep looking at it it will repeat with a quicker dwell each time - useful for scrolling down a list with arrow keys, for example:
 ```xml
-    <KeyGroup Name="AcceleratingKeys" CompletionTimes="100%, 80%, 60%, 40%, 25%"  />    
+    <KeyGroup Name="AcceleratingKeys" CompletionTimes="100%, 80%, 60%, 40%, 25%, 25%"  />    
 ```
 
 More information about all the properties that can be set in a key group are found at [Creating-and-Using-Dynamic-Keyboards](https://github.com/Optikey/Optikey/wiki/Creating-and-Using-Dynamic-Keyboards#keyboard-header)
