@@ -88,18 +88,18 @@ See [What can a DynamicKey do?](What-can-a-DynamicKey-do) for full details of wh
 You may optionally define key groups with certain properties, to override the default styling or behaviour of on or more keys. The name of the keygroup can be used in a key definition to associate a key with a  key group. 
 
 Keygroups can be used for styling, for example any keys assigned this keygroup will have an orange background and green foreground. 
-```
+```xml
     <KeyGroup Name="OrangeKeys" BackgroundColor="orange" ForegroundColor="green"/>
 ```
 
 They can also be used to change dwelling behaviour, for instance any keys assigned this keygroup will trigger as soon as you look at them (and then trigger a second time after a full dwell has elapsed)
-```
+```xml
     <KeyGroup Name="FastKeys" CompletionTimes="1%, 100%" />
 ```
 
 This keygroup will use a full dwell time initially, but if you keep looking at it it will repeat with a quicker dwell each time - useful for scrolling down a list with arrow keys, for example:
-```
-    <KeyGroup Name="AcceleratingKeys" CompletionTimes="100%, 80%, 60%, 40%, 25%, 25%"  />    
+```xml
+    <KeyGroup Name="AcceleratingKeys" CompletionTimes="100%, 80%, 60%, 40%, 25%"  />    
 ```
 
 More information about all the properties that can be set in a key group are found at [Creating-and-Using-Dynamic-Keyboards](https://github.com/Optikey/Optikey/wiki/Creating-and-Using-Dynamic-Keyboards#keyboard-header)
