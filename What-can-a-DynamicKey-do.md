@@ -57,6 +57,14 @@ When you press a key on a physical keyboard or a gamepad with your finger or thu
 
 A `KeyPress` action as used in the above examples is the simplest way to perform a full keypress (DOWN and then UP). It includes a short default delay. This delay can be customised in OKGO's settings (right click -> Settings -> Controls).
 
+You can also specify the duration for a specific key press using a `Duration` attribute, where the duration is specified in milliseconds:
+```xml
+<DynamicKey>
+     <Label>A</Label>
+     <KeyPress Duration="100">XBoxA</KeyPress>
+</DynamicKey>	
+```
+
 Sometimes you may need more control over a key press, for instance pressing a particular button/key for longer, or pressing more than one button at a time. In this case you can explicitly control the `KeyDown` and `KeyUp` events separately. Here is an example in which the (A) button is pressed for 500 milliseconds. 
 
 ```xml
