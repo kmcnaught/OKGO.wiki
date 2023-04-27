@@ -8,7 +8,11 @@ When you define a `DynamicKey`, it can be given a label and/or a symbol. If it h
 </DynamicKey>
 ```
 
-The possible values for the symbol can either be one of the built-in Optikey symbols listed here: [Optikey symbols](Optikey-symbols) or an icon in the MahApp's icon library listed here: [MaterialDesign symbols](MaterialDesign-symbols)
+The possible values for the symbol can be 
+- one of the built-in Optikey symbols listed here: [Optikey symbols](Optikey-symbols); or 
+- an icon in the MahApp's icon library listed here: [MaterialDesign symbols](MaterialDesign-symbols); or
+- an icon in the RPG-Awesome icon list here: [RPG Awesome symbols](https://nagoshiashumari.github.io/Rpg-Awesome/)
+
 
 As an example of the different symbols available in Optikey, this keyboard shows various arrows, and the difference between keys with either symbol, label or both:
 <details>
