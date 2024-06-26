@@ -1,0 +1,271 @@
+## Optikey actions (aka FunctionKeys)
+
+This is a list of all built in Optikey actions, that can be used in an `<Action>` element
+
+- AddToDictionary
+- Alpha1Keyboard
+- Alpha2Keyboard
+- Alpha3Keyboard
+- ArrowDown (equivalent to `<KeyPress>ArrowDown</KeyPress>`)
+- ArrowLeft (equivalent to `<KeyPress>ArrowLeft</KeyPress>`)
+- ArrowRight (equivalent to `<KeyPress>ArrowRight</KeyPress>`)
+- ArrowUp (equivalent to `<KeyPress>ArrowUp</KeyPress>`)
+- Attention
+- BackFromKeyboard
+- BackMany
+- BackOne (equivalent to `<KeyPress>BackOne</KeyPress>`)
+- Break (equivalent to `<KeyPress>Break</KeyPress>`)
+- BrowserBack (equivalent to `<KeyPress>BrowserBack</KeyPress>`)
+- BrowserForward (equivalent to `<KeyPress>BrowserForward</KeyPress>`)
+- BrowserHome (equivalent to `<KeyPress>BrowserHome</KeyPress>`)
+- BrowserSearch (equivalent to `<KeyPress>BrowserSearch</KeyPress>`)
+- Calibrate
+- CatalanSpain
+- ClearScratchpad
+- CollapseDock
+- CommuniKate
+- CommuniKateKeyboard
+- ConversationAlpha1Keyboard
+- ConversationAlpha2Keyboard
+- ConversationAlpha3Keyboard
+- ConversationCommuniKateKeyboard
+- ConversationConfirmKeyboard
+- ConversationConfirmYes
+- ConversationConfirmNo
+- ConversationNumericAndSymbolsKeyboard
+- CopyAllFromScratchpad
+- CroatianCroatia
+- Currencies1Keyboard
+- Currencies2Keyboard
+- CzechCzechRepublic
+- DanishDenmark
+- DecreaseOpacity
+- Delete (equivalent to `<KeyPress>Delete</KeyPress>`)
+- Diacritic1Keyboard
+- Diacritic2Keyboard
+- Diacritic3Keyboard
+- DutchBelgium
+- DutchNetherlands
+- DynamicKeyboard
+- DynamicKeyboardNext
+- DynamicKeyboardPrev
+- End (equivalent to `<KeyPress>End</KeyPress>`)
+- EnglishCanada
+- EnglishUK
+- EnglishUS
+- ExpandToBottom
+- ExpandToBottomAndLeft
+- ExpandToBottomAndRight
+- ExpandToLeft
+- ExpandToRight
+- ExpandToTop
+- ExpandToTopAndLeft
+- ExpandToTopAndRight
+- Escape (equivalent to `<KeyPress>Escape</KeyPress>`)
+- ExpandDock
+- F1 (equivalent to `<KeyPress>F1</KeyPress>`)
+- F2 (equivalent to `<KeyPress>F2</KeyPress>`)
+- F3 (equivalent to `<KeyPress>F3</KeyPress>`)
+- F4 (equivalent to `<KeyPress>F4</KeyPress>`)
+- F5 (equivalent to `<KeyPress>F5</KeyPress>`)
+- F6 (equivalent to `<KeyPress>F6</KeyPress>`)
+- F7 (equivalent to `<KeyPress>F7</KeyPress>`)
+- F8 (equivalent to `<KeyPress>F8</KeyPress>`)
+- F9 (equivalent to `<KeyPress>F9</KeyPress>`)
+- F10 (equivalent to `<KeyPress>F10</KeyPress>`)
+- F11 (equivalent to `<KeyPress>F11</KeyPress>`)
+- F12 (equivalent to `<KeyPress>F12</KeyPress>`)
+- F13 (equivalent to `<KeyPress>F13</KeyPress>`)
+- F14 (equivalent to `<KeyPress>F14</KeyPress>`)
+- F15 (equivalent to `<KeyPress>F15</KeyPress>`)
+- F16 (equivalent to `<KeyPress>F16</KeyPress>`)
+- F17 (equivalent to `<KeyPress>F17</KeyPress>`)
+- F18 (equivalent to `<KeyPress>F18</KeyPress>`)
+- F19 (equivalent to `<KeyPress>F19</KeyPress>`)
+- F20 (equivalent to `<KeyPress>F20</KeyPress>`)
+- F21 (equivalent to `<KeyPress>F21</KeyPress>`)
+- F22 (equivalent to `<KeyPress>F22</KeyPress>`)
+- F23 (equivalent to `<KeyPress>F23</KeyPress>`)
+- F24 (equivalent to `<KeyPress>F24</KeyPress>`)
+- FinnishFinland
+- FocusAtPoint
+- FrenchFrance
+- FrenchCanada
+- GeorgianGeorgia
+- GermanGermany
+- GreekGreece
+- HebrewIsrael
+- HindiIndia
+- Home (equivalent to `<KeyPress>Home</KeyPress>`)
+- HungarianHungary
+- IncreaseOpacity
+- Insert (equivalent to `<KeyPress>Insert</KeyPress>`)
+- ItalianItaly
+- JapaneseJapan
+- KoreanKorea
+- LanguageKeyboard
+- LeftAlt (equivalent to `<KeyPress>LeftAlt</KeyPress>`)
+- LeftCtrl (equivalent to `<KeyPress>LeftCtrl</KeyPress>`)
+- LeftShift (equivalent to `<KeyPress>LeftShift</KeyPress>`)
+- LeftWin (equivalent to `<KeyPress>LeftWin</KeyPress>`)
+- LookToScrollActive
+- LookToScrollBounds
+- LookToScrollIncrement
+- LookToScrollMode
+- LookToScrollSpeed
+- Menu (equivalent to `<KeyPress>Menu</KeyPress>`)
+- MenuKeyboard
+- Minimise
+- More
+- MouseDrag
+- MouseDragLive
+- MouseKeyboard
+- MouseLeftClick
+- MouseLeftClickAtCentre
+- MouseLeftDoubleClick
+- MouseLeftDownUp
+- MouseMagneticCursor
+- MouseMiddleClick
+- MouseMiddleDownUp
+- MouseMoveAmountInPixels
+- MouseMoveAndLeftClick
+- MouseMoveAndLeftDoubleClick
+- MouseMoveAndMiddleClick
+- MouseMoveAndRightClick
+- MouseMoveTo
+- MouseMoveToBottom
+- MouseMoveToLeft
+- MouseMoveToRight
+- MouseMoveToTop
+- MouseRightClick
+- MouseRightDownUp
+- MouseScrollAmountInClicks
+- MouseMoveAndScrollToBottom
+- MouseMoveAndScrollToLeft
+- MouseMoveAndScrollToRight
+- MouseMoveAndScrollToTop
+- MouseScrollToTop
+- MouseScrollToBottom
+- MouseMagnifier
+- MoveAndResizeAdjustmentAmount
+- MoveToBottom
+- MoveToBottomAndLeft
+- MoveToBottomAndLeftBoundaries
+- MoveToBottomAndRight
+- MoveToBottomAndRightBoundaries
+- MoveToBottomBoundary
+- MoveToLeft
+- MoveToLeftBoundary
+- MoveToRight
+- MoveToRightBoundary
+- MoveToTop
+- MoveToTopAndLeft
+- MoveToTopAndLeftBoundaries
+- MoveToTopAndRight
+- MoveToTopAndRightBoundaries
+- MoveToTopBoundary
+- MultiKeySelectionIsOn
+- NextSuggestions
+- NoQuestionResult
+- NumberLock (equivalent to `<KeyPress>NumberLock</KeyPress>`)
+- NumericAndSymbols1Keyboard
+- NumericAndSymbols2Keyboard
+- NumericAndSymbols3Keyboard
+- NumPad0 (equivalent to `<KeyPress>NumPad0</KeyPress>`)
+- NumPad1 (equivalent to `<KeyPress>NumPad1</KeyPress>`)
+- NumPad2 (equivalent to `<KeyPress>NumPad2</KeyPress>`)
+- NumPad3 (equivalent to `<KeyPress>NumPad3</KeyPress>`)
+- NumPad4 (equivalent to `<KeyPress>NumPad4</KeyPress>`)
+- NumPad5 (equivalent to `<KeyPress>NumPad5</KeyPress>`)
+- NumPad6 (equivalent to `<KeyPress>NumPad6</KeyPress>`)
+- NumPad7 (equivalent to `<KeyPress>NumPad7</KeyPress>`)
+- NumPad8 (equivalent to `<KeyPress>NumPad8</KeyPress>`)
+- NumPad9 (equivalent to `<KeyPress>NumPad9</KeyPress>`)
+- PgDn (equivalent to `<KeyPress>PgDn</KeyPress>`)
+- PgUp (equivalent to `<KeyPress>PgUp</KeyPress>`)
+- PhysicalKeysKeyboard
+- Plugin
+- PersianIran
+- PolishPoland
+- PortuguesePortugal
+- PreviousSuggestions
+- PrintScreen (equivalent to `<KeyPress>PrintScreen</KeyPress>`)
+- Quit
+- ReloadKeyboard
+- RepeatLastMouseAction
+- Restart
+- RussianRussia
+- ScrollLock (equivalent to `<KeyPress>ScrollLock</KeyPress>`)
+- SelectVoice
+- SerbianSerbia
+- ShrinkFromBottom
+- ShrinkFromBottomAndLeft
+- ShrinkFromBottomAndRight
+- ShrinkFromLeft
+- ShrinkFromRight
+- ShrinkFromTop
+- ShrinkFromTopAndLeft
+- ShrinkFromTopAndRight
+- SimplifiedAlphaClear
+- SimplifiedKeyboardAlphaGroup1All
+- SimplifiedKeyboardAlphaGroup2All
+- SimplifiedKeyboardAlphaGroup3All
+- SimplifiedKeyboardAlphaGroup4All
+- SimplifiedKeyboardAlphaGroup5All
+- SimplifiedKeyboardAlphaGroup6All
+- SimplifiedKeyboardAlphaGroup7All
+- SimplifiedKeyboardAlphaGroup8All
+- SimplifiedKeyboardAlphaGroup9All
+- SimplifiedKeyboardAlphaGroup10All
+- SimplifiedKeyboardAlphaGroup1SubGroup1
+- SimplifiedKeyboardAlphaGroup1SubGroup2
+- SimplifiedKeyboardAlphaGroup1SubGroup3
+- SimplifiedKeyboardAlphaGroup2SubGroup1
+- SimplifiedKeyboardAlphaGroup2SubGroup2
+- SimplifiedKeyboardAlphaGroup2SubGroup3
+- SimplifiedKeyboardAlphaGroup3SubGroup1
+- SimplifiedKeyboardAlphaGroup3SubGroup2
+- SimplifiedKeyboardAlphaGroup3SubGroup3
+- SimplifiedKeyboardAlphaGroup4SubGroup1
+- SimplifiedKeyboardAlphaGroup4SubGroup2
+- SimplifiedKeyboardAlphaGroup4SubGroup3
+- SimplifiedKeyboardNumericAll
+- SimplifiedKeyboardNumericGroup1
+- SimplifiedKeyboardNumericGroup2
+- SimplifiedKeyboardNumericGroup3
+- SimplifiedKeyboardGermanUmlaut
+- SimplifiedKeyboardHome
+- SizeAndPositionKeyboard
+- Sleep
+- SlovakSlovakia
+- SlovenianSlovenia
+- SpanishSpain
+- Speak
+- Suggestion1
+- Suggestion2
+- Suggestion3
+- Suggestion4
+- Suggestion5
+- Suggestion6
+- ToggleCaseOfPreviousCharacter
+- Translation
+- TurkishTurkey
+- UkrainianUkraine
+- UrduPakistan
+- WebBrowsingKeyboard
+- YesQuestionResult
+- LeftJoystick
+- RightJoystick
+- LegacyJoystick
+- LegacyTriggerJoystick
+- ResetJoystick
+- MouseJoystick
+- WasdJoystick
+- JoystickXSensitivityUp
+- JoystickXSensitivityDown
+- JoystickYSensitivityUp
+- JoystickYSensitivityDown
+- CopyJoystickSettings
+- ResetAllJoystickSettings
+- NoJoystick
+- SetJoystickCentre
