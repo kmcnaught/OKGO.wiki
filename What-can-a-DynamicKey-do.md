@@ -116,7 +116,9 @@ You can have finer control over joysticks by treating the "thumb stick" as a but
 * `<KeyPress>XboxLeftThumb</KeyPress>` presses and release the left thumb stick in neutral
 * `<KeyDown>XboxRightThumb</KeyDown>` holds down the right thumb stick in neutral
 * `<KeyDown>XboxLeftThumbLeft</KeyDown>` holds the left joystick down to the left.
-* `<KeyPress Duration="100">XBoxLeftThumb | NorthEast | 0.25 </KeyPress >` presses the left joystick at 25% up and to the right, for 100 milliseconds, then releases. 
+* `<KeyDown>XBoxLeftThumb | NorthEast | 0.25 </KeyDown><Wait>100</Wait><KeyUp>XBoxLeftThumb | NorthEast | 0.25 </KeyUp>` presses the left joystick at 25% up and to the right, for 100 milliseconds, then releases. 
+
+[Note that currently `<KeyPress Duration=...` doesn't seem to respect the duration for a joystick "press" - this is a bug that will be fixed]
 
 In general you can construct a request as follows:
 ``` c#
