@@ -115,11 +115,11 @@ A `KeyDown`, `KeyUp`, `KeyPress` or `KeyToggle` can be defined for any of the fo
 You can have finer control over joysticks by treating the "thumb stick" as a button, but with specified direction to press. For example:
 * `<KeyPress>XboxLeftThumb</KeyPress>` presses and release the left thumb stick in neutral
 * `<KeyDown>XboxRightThumb</KeyDown>` holds down the right thumb stick in neutral
-* `<KeyDown>XboxLeftThumbLeft</KeyDown> holds the left joystick down to the left.
+* `<KeyDown>XboxLeftThumbLeft</KeyDown>` holds the left joystick down to the left.
 * `<KeyPress Duration="100">XBoxLeftThumb | NorthEast | 0.25 </KeyPress >` presses the left joystick at 25% up and to the right, for 100 milliseconds, then releases. 
 
 In general you can construct a request as follows:
-```
+``` c#
 // XBoxLeftThumbLeft
 // XBoxRightThumbUp
 // Any combination: XBox{Left/Right}Thumb{Left/Right/Up/Down/Forward/Back/Backward}
