@@ -2,7 +2,7 @@
 
 OK, Game On! (working title) or “OKGO” is a Windows application offering eye control access to many games via keyboard, mouse and gamepad emulation. It is based on the excellent [Optikey](https://github.com/OptiKey/OptiKey/) and [EyeMine](https://github.com/SpecialEffect/EyeMine/) projects.
 
-[![YouTube showreel](https://raw.githubusercontent.com/wiki/kmcnaught/OKGO/resources/okgo_showreel2.png)](https://www.youtube.com/watch?v=50Eu3Ma32Xc&vq=hd1080 "OKGO showreel on youtube")
+[![YouTube showreel](https://raw.githubusercontent.com/wiki/kmcnaught/OKGO/resources/OKGOreel.png)](https://www.youtube.com/watch?v=50Eu3Ma32Xc&vq=hd1080 "OKGO showreel on youtube")
 
 # Setup
 
