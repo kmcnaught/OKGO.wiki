@@ -12,6 +12,9 @@ The possible values for the symbol can be
 - one of the built-in Optikey symbols listed here: [Optikey symbols](Optikey-symbols); or 
 - an icon from Google's Material Design icon library listed here: [MaterialDesign symbols](https://pictogrammers.com/library/mdi/); or
 - an icon in the RPG-Awesome icon list here: [RPG Awesome symbols](https://nagoshiashumari.github.io/Rpg-Awesome/)
+- a `Geometry` extracted from an SVG, e.g. 
+
+`<Symbol>M 21,8 H 15 C 14.4,8 14,7.6 14,7 14,6.4 14.4,6 15,6 h 6 c 0.6,0 1,0.4 1,1 0,0.6 -0.4,1 -1,1 z m 0,10 h -5.4 c -0.7,0 -1.4,-0.4 -1.7,-1 L 8.4,8 H 3 C 2.4,8 2,7.6 2,7 2,6.4 2.4,6 3,6 h 5.4 c 0.7,0 1.4,0.4 1.7,1 l 5.4,9 H 21 c 0.6,0 1,0.4 1,1 0,0.6 -0.4,1 -1,1 z</Symbol>`
 
 
 As an example of the different symbols available in Optikey, this keyboard shows various arrows, and the difference between keys with either symbol, label or both:
